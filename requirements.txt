@@ -1,0 +1,9 @@
+pipecat-ai[openai,sarvam,silero,websocket,webrtc,runner]
+pipecat-ai-small-webrtc-prebuilt
+twilio
+fastapi
+uvicorn
+python-dotenv
+loguru
+openai
+openpyxl

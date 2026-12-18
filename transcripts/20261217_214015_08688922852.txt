@@ -1,0 +1,2 @@
+Parent: Hello.
+Agent: Hello and namaste! My name is Priya, and I am an AI assistant calling from Sisya Class. We received your enquiry showing interest in our classes for school children. Are you comfortable continuing in English, or would you prefer Telugu, Hindi, or another Indian language?

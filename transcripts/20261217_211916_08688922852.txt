@@ -1,0 +1,31 @@
+Parent: Hi.
+Agent: Hello and namaste! This is Priya, an AI assistant calling from Sisya Class. We received your enquiry showing interest in our classes for school students. Are you comfortable continuing in English, or would you prefer Telugu, Hindi, or another Indian language?
+Parent: What all languages you understand?
+Agent: I can understand and speak in English, Telugu, Hindi, Tamil, Kannada, Malayalam, Marathi, Bengali, Gujarati, Punjabi, and Odia. Which language would you like to continue in?
+Parent: क्या आपको मेरी बात समझ में आ रही है?
+Agent: जी, आपकी बात मुझे पूरी तरह समझ में आ रही है। क्या आपके बच्चे को पढ़ाई में कुछ परेशानी हो रही है, और क्या आप tuition support देख रहे हैं? Sisya Class में हम पूरी मदद करते हैं, और खासतौर पर Maths, English, Physics, Chemistry या Biology जैसे subjects के लिए एक-एक प्रोग्राम भी हैं। क्या आपको इसमें interest है?
+Parent: ਤੂੰ ਮੈਂ ਤੈਨੂੰ ਕੀ ਦੱਸਿਆ?
+Agent: ਹਾਂ ਜੀ, ਮੈਂ ਤੁਹਾਡੀ ਗੱਲ ਸਮਝ ਰਹੀ ਹਾਂ। ਕੀ ਤੁਹਾਡਾ ਬੱਚਾ ਪੜ੍ਹਾਈ ਵਿੱਚ ਮਦਦ ਚਾਹੁੰਦਾ ਹੈ? ਸਾਡੀ Sisya Class ਵਿੱਚ ਅਸੀਂ ਹਰੇਕ ਵਿਸ਼ੇ ਲਈ tuition support ਦਿੰਦੇ ਹਾਂ। ਤੁਹਾਨੂੰ ਦੱਸਣਾ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ਕੀ ਤੁਸੀਂ ਇਸ ਵਿੱਚ interested ਹੋ, ਤਾਂ ਮੈਂ fees ਦੀ ਜਾਣਕਾਰੀ ਵੀ ਦੇ ਸਕਦੀ ਹਾਂ?
+Parent: तो आप तो मेरी बात समझ ही नहीं रहे हैं। फ्लर्टिंग? आई एम स्पीकिंग पंजाबी ब्रो।
+Agent: माफ कीजिएगा, सर। मैं आपकी भाषा समझ रही हूँ, कोई फ्लर्टिंग यहाँ नहीं हो रही है। आप पंजाबी में बात कर सकते हैं, मैं उसी में जवाब दूँगी। 
+
+ਕੀ ਤੁਸੀਂ ਅੱਗੇ ਗੱਲ ਕਰਨ ਲਈ comfortable ਹੋ? ਤੁਸੀਂ ਦੱਸੋ ਕਿ ਤੁਸੀਂ ਸਾਡੀਆਂ Sisya Class ਤuition ਜਾਂ programmes ਵਿੱਚ interested ਹੋ?
+Parent: Yes.
+Agent: ਧੰਨਵਾਦ ਜੀ। ਤੁਹਾਡੇ ਬੱਚੇ ਦਾ grade ਕੁੱਝ ਦੱਸ ਸਕਦੇ ਹੋ? ਮੈਂ ਉਨ੍ਹਾਂ ਲਈ annual fee ਦੱਸ ਦਿਆਂ। ਜੇ ਤੁਹਾਨੂੰ Maths ਦੇ ਲੰਬੇ ਕੋਰਸ ਦੀ ਵੀ ਲੋੜ ਹੋਵੇ, ਉਹਦਾ fee ਵੀ ਦੱਸ ਜਾਵੇਗਾ।
+Parent: मेरा नाम।
+Parent: ਮੇਰਾ ਮੁੰਡਾ 5ਵੀਂ ਗ੍ਰੇਡ ਵਿੱਚ ਹੈ।
+Parent: ਉਹਦਾ ਪਰਫੋਰਮੈਂਸ ਕੀ ਕੀ ਚੱਲ ਰਿਹਾ?
+Agent: ਮੈਂ ਸਮਝਦੀ ਹਾਂ ਜੀ। ਤਸੀਂ ਪੁੱਛ ਰਹੇ ਹੋ ਕਿ ਤੁਸੀਂ ਆਪਣੇ ਮੁੰਡੇ ਦੇ ਪੜਾਈ ਦੇ ਹਾਲਾਤ ਜਾਂ ਰਿਪੋਰਟ ਪੁੱਛ ਰਹੇ ਹੋ। ਮੈਂ ਮਾਫੀ ਚਾਹੁੰਦੀ ਹਾਂ, ਮੈਨੂੰ ਉਨ੍ਹਾਂ ਦੀ ਵਿਅਕਤੀਗਤ performance ਜਾਂ marks ਦੀ ਜਾਣਕਾਰੀ ਨਹੀਂ ਹੈ। 
+
+ਜੇ ਤੁਸੀਂ Sisya Class 'ਚ enroll ਕਰਵਾਉਣ ਵਿਚ interested ਹੋ, ਤਾਂ ਸਾਡੀ ਟੀਮ ਤੁਹਾਡੇ ਨਾਲ ਜਲਦੀ ਸੰਪਰਕ ਕਰ ਲਏਗੀ ਤੇ ਤੁਹਾਨੂੰ detail ਚੀਜ਼ਾਂ ਦੱਸ ਦੇਵੇਗੀ। 
+
+5ਵੀਂ ਗ੍ਰੇਡ ਦੀ ਸਾਲਾਨਾ fee 18,999 ਰੁਪਏ ਹੈ। ਜੇ ਤੁਸੀਂ Maths Long Term Course ਵਿੱਚ enroll ਕਰਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ, ਉਹ 10,999 ਰੁਪਏ ਹੈ। 
+
+ਕੀ ਮੈਂ ਤੁਹਾਡਾ ਨਾਮ ਲੈ ਕੇ ਸਿਸਿਆ ਕਲਾਸ ਦੀ ਟੀਮ ਨੂੰ ਕਹਿ ਦੇਵਾਂ ਕਿ ਤੁਸੀਂ interested ਹੋ?
+Parent: Yes.
+Parent: फ्री मॉडल से भी आता है, पेड मॉडल से तो और भी अच्छा चलता है।
+Agent: ਧੰਨਵਾਦ ਜੀ। ਤੁਹਾਡੀ ਗੱਲ ਬਿਲਕੁਲ ਠੀਕ ਹੈ—ਕਈ ਵਾਰ free model ਨਾਲ ਵੀ ਫ਼ਰਕ ਪੈਂਦਾ ਹੈ, ਪਰ paid programmes ਵਿੱਚ ਹੋਰ ਵਿਸ਼ੇਸ਼ support ਮਿਲਦੀ ਹੈ। 
+
+ਹੁਣ ਮੈਂ ਤੁਹਾਡੀ ਬੇਨਤੀ ਸਾਡੀ ਟੀਮ ਤੱਕ ਪਹੁੰਚਾ ਰਹੀ ਹਾਂ।
+Parent: Okay.
+Parent: और के चल रहा है?

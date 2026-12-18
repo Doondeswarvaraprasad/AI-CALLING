@@ -1,0 +1,14 @@
+Parent: Hi.
+Agent: Hello and namaste, this is Priya. I am an AI assistant calling from Sisya Class. We received an enquiry showing that you are interested in our classes. Are you comfortable continuing in English, or would you prefer Telugu, Hindi, or another language?
+Agent: Hello and namaste! This is Priya here, I am an AI assistant calling from Sisya Class. We received your enquiry showing interest in our classes for school students. Are you comfortable continuing in English, or would you prefer Telugu, Hindi, or another Indian language?
+Parent: I'm comfortable in Telugu.
+Agent: ధన్యవాదాలు, నేను ఇప్పుడు తెలుగు లో మాట్లాడతాను. మీ పిల్లవాడు చదువుల్లో ఇబ్బంది పడుతున్నారా? మీరు tuition support చూస్తున్నారా? Sisya Class మీకు అన్ని విషయాల్లో సహాయం చేస్తుంది. Maths, English, Physics, Chemistry, Biology లాంటి subjects లో బలహీనమైన పిల్లలకు ప్రత్యేక కోర్సులు ఉన్నాయి. మీకు ఆసక్తి ఉందా? నేనూ yearly fees వివరాలు చెప్పనా?
+Parent: So. ఎన్నెన్ని కోర్సెస్ ఉన్నాయో కెన్ యు లెట్ మీ నో.
+Parent: For a grade.
+Parent: ନାହିଁ।
+Agent: ସର୍, କୌଣସି ସମସ୍ୟା ନାହିଁ। ଦୟାକରି ଆମକୁ ଭବିଷ୍ୟତରେ ଭାବିବେ। କିଛି ଦରକାର ହେଲେ ଯେକେବେଳେ ଆମକୁ ସମ୍ପର୍କ କରନ୍ତୁ। ଧନ୍ୟବାଦ।
+Parent: గ్రేడ్ 9 క్లాసెస్ లో ఏమేం కోర్సెస్ ఉన్నాయో కొంచెం చెప్తారా?
+Agent: ଧନ୍ୟବାଦ ସର୍, ଆମ ଟିମ ଆପଣଙ୍କ ସହ ଶୀଘ୍ର ଯୋଗାଯୋଗ କରିବେ। ନମସ୍କାର।
+Parent: Vishakapatnam.
+Parent: Yes.
+Parent: ఒక్క నిమిషం, ఎంతకంటే?

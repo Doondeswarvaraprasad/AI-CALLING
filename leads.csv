@@ -1,0 +1,9 @@
+﻿time,phone,lead_status,summary,grade,language,call_seconds,call_sid
+2026-12-17 21:07:14,08688922852,POSITIVE,"Parent expressed interest, asked about fees, confirmed child's grade, and requested to speak with an agent.",7,Telugu,126,10247a89502c172bfbcb0f3041991ach
+2026-12-17 21:11:11,08688922852,NEGATIVE,The parent ultimately said they did not like the offer and showed no interest.,,Hindi,122,e14dfea4f5e23ba5caae0dc9a8d81ach
+2026-12-17 21:16:07,08688922852,POSITIVE,The parent asked about available courses for grade 9 and inquired about the price.,9,Telugu,115,b3cbef0bc645473faa31dc6ca1f31ach
+2026-12-17 21:19:16,08688922852,POSITIVE,"Parent showed interest, provided child's grade, and agreed to be contacted by the team.",5,Punjabi,99,008e8ee4f946169e821e7f5616171ach
+2026-12-17 21:40:15,08688922852,NEUTRAL,The parent only greeted and did not express interest or disinterest.,,English,14,e206ff05195a24b1dbecdbd988071ach
+2026-12-18 12:09:09,08688922852,NEUTRAL,The parent responded with yes but provided no further information.,,Punjabi,12,50917564ab666971475c656abbde1aci
+2026-12-18 12:23:42,08688922852,POSITIVE,"The parent showed clear interest, asked about fees, shared the child's grade, and agreed to be contacted by a sales agent.",4th,Hindi,123,c2e645b9cf943635305061e40dff1aci
+2026-12-18 12:39:19,08825114911,NEUTRAL,The parent did not show clear interest or commitment during the call.,,Bhojpuri,124,4774e12d362ff600602c22a3cc581aci

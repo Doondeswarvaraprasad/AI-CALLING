@@ -1,0 +1,15 @@
+Parent: Hello.
+Parent: Hello.
+Agent: Hello, namaste. My name is Priya, I am an AI assistant calling from Sisya Class. We received your enquiry showing interest in our classes. Are you comfortable continuing in English, or do you prefer Telugu, Hindi or another Indian language?
+Parent: आणि ते पेपर भरतो.
+Parent: Yes.
+Parent: जी जी।
+Agent: बहुत धन्यवाद। क्या आपके बच्चे को पढ़ाई में दिक्कत आ रही है, और क्या आप ट्यूशन सपोर्ट ढूंढ रहे हैं?
+Parent: भोजपुरी में बात करो, भोजपुरी।
+Agent: ठीक बा, हम अब भोजपुरी में बात करब। अपने के बच्चा पढ़ाई में परेशानी महसूस करता? ट्यूशन के मदद चाहीं? Sisya Class पूरा सपोर्ट दे सकेला, आउर खास Maths, English, Physics, Chemistry, Biology जइसन सब्जेक्ट में भी प्रोग्राम बा। अपने के रूचि बा? फीस के जानकारी भेजीं?
+Parent: हमारा बच्चा तो पढ़ नहीं पाया, पढ़े-लिखे में।
+Agent: कोई बात ना, हम समझ सकीले। अगर आगे कभी पढ़ाई के बारे में सोचब, या मदद चाहीं, त हमनी के जरूर याद करब। धन्यवाद, नमस्ते।
+Parent: पढ़ाई के बारे में, पढ़ाई के बारे में सोचो मतलब।
+Parent: कुछ बोलबो की ना?
+Parent: Not speaking anything.
+Parent: Hello.

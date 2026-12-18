@@ -1,0 +1,13 @@
+Parent: Hello.
+Parent: Hi.
+Agent: Hello and namaste! My name is Priya. I’m an AI assistant calling from Sisya Class. We received your enquiry showing interest in our classes for students. Would you like to continue in English, or do you prefer Telugu, Hindi, or another Indian language?
+Agent: Hello and namaste. My name is Priya, I am an AI assistant calling from Sisya Class. We received your enquiry showing interest. Are you comfortable continuing in English, or would you prefer Telugu, Hindi or any other Indian language?
+Parent: मैं हिंदी में बात करना चाहता हूँ।
+Agent: बहुत अच्छा, हम हिंदी में बात करेंगे। क्या आपके बच्चे को पढ़ाई में कोई परेशानी हो रही है, और क्या आप ट्यूशन सपोर्ट देख रहे हैं? Sisya Class आपके बच्चे को पूरी मदद कर सकता है, और हमारे पास Maths, English, Physics, Chemistry या Biology जैसे सब्जेक्ट्स के लिए स्पेशल प्रोग्राम्स हैं। क्या आप इसमें दिलचस्पी रखते हैं? क्या मैं आपको सालाना फीस की डिटेल्स बताऊँ?
+Parent: हाँ जी, मेरे बच्चे 4थ क्लास में पढ़ रहे हैं। थोड़ा मेरा बच्चा का फ़ीस स्ट्रक्चर कोई बता सकते हैं आप?
+Agent: जी बिलकुल, 4th क्लास के लिए सालाना फीस 17,999 रुपये है। अगर आपके बच्चे को Maths में खास मदद चाहिए, तो Maths Long Term Course की सालाना फीस 10,999 रुपये है। 
+
+क्या आप चाहेंगे कि हमारी Sisya Class टीम आपसे जल्दी संपर्क करे?
+Parent: हाँ जी, मैं इंटरेस्टेड हूँ। थोड़ा एजेंट को आप बुला सकते हो?
+Agent: बहुत धन्यवाद सर/मैडम। हमारी टीम का एजेंट आपसे बहुत जल्दी संपर्क करेगा। आपके समय के लिए धन्यवाद। नमस्ते।
+Parent: Thank you.

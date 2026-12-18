@@ -1,0 +1,17 @@
+Parent: Hello.
+Agent: Hello and namaste. My name is Priya, I am an AI assistant calling from Sisya Class. We received an enquiry from your side showing interest in our classes. Are you comfortable continuing in English, or would you prefer Telugu, Hindi, or another Indian language?
+Parent: I will prefer Hindi, Hindi language.
+Agent: Dhanyavaad sir. Kya aapke bachche ko padhai mein dikkat aa rahi hai, aur kya aap tuition support dekh rahe hain? Sisya Class all-round support aur khaas kar Maths, English, Physics, Chemistry, ya Biology jaise subjects ke liye specialized programs deta hai. Jaise Maths Long Term Course bhi hai. Kya aap interested hain, main aapko annual fee bataun?
+Parent: नहीं, मैं इंटरेस्टेड अभी नहीं हूँ। आप कृपया आप मुझे थोड़ा और एक्सप्लेन करेंगे? क्लास के बारे में और।
+Agent: Bilkul sir. Sisya Class classes 1 se 10 tak ke bachchon ke liye hai. Humara focus un bachchon par hai jo padhai mein weak feel karte hain, khaas taur pe Maths, English, Physics, Chemistry, ya Biology jaise subjects mein. Maths ke liye hamaara ek special Long Term Course bhi hai. 
+
+Jo bhi doubts ya problems hain, teachers unmein help karte hain. Aur classes school syllabus ke sath chalte hain. Baki regular classes, timing ya demo class jaise details team aapko callback par detail mein bata degi. 
+
+Kya ab main aapko fee ki details bataun, ya team ko aapke sath contact karne ke liye bolun?
+Parent: Hoon.
+Parent: Yes.
+Parent: तेजस कैसे हेल्प करते हैं मैम?
+Agent: Sir, Sisya Class mein teachers aapke bachche ko har subject mein personally guide karte hain. Agar bachcha Maths, English, ya kisi aur subject mein weak hai, toh teachers concepts samjhate hain, doubts clear karte hain, aur regular practice karate hain. Maths ke liye ek alag Long Term Course bhi hai, jismein aur bhi jyada support milta hai. 
+
+Aur agar aapko aur detail chahiye, toh hamari team jab call karegi, aap unse sab pooch sakte hain. Main ab aapse puchoon ki bachcha kis grade mein hai, taki main aapko annual fee bata saku?
+Parent: नहीं मैम, मुझे पसंद नहीं आई।

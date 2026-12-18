@@ -1,0 +1,15 @@
+Parent: Hello.
+Parent: Hello.
+Agent: Hello and namaste. My name is Priya, I am an AI assistant calling from Sisya Class. We received an enquiry showing interest from you. Are you comfortable to continue in English, or would you prefer Telugu, Hindi, or any other Indian language?
+Parent: So, um. తెలుగు.
+Agent: బాగుందిండి. మీ పిల్లవాడు చదువు లో కష్టపడుతున్నాడా? ట్యూషన్ సపోర్ట్ కావాలనుకుంటున్నారా? Sisya Class మొత్తం subjects కి సపోర్ట్ ఇస్తుంది. Maths లాంటి subjects లో బలహీనంగా ఉన్న పిల్లలకు స్పెషల్ ప్రోగ్రామ్స్ ఉన్నాయి, ఉదాహరణకు Maths Long Term Course. మీరు ఆసక్తిగా ఉన్నారా? annual fee వివరాలు చెప్పనా?
+Parent: యా, నేను ఆసక్తిగా ఉన్నాను, ఫీజు వివరాలు చెప్తారా కొంచెం?
+Agent: మీ పిల్లవాడు ఏ grade లో ఉన్నాడు చెప్పగలారా? Grade తెలుసుకుంటే, annual fee మరియు Maths Long Term Course fee కూడా చెప్తాను.
+Parent: हूं।
+Parent: మా పిల్లవాడు 7వ క్లాస్ చదువుతున్నాడు.
+Agent: 7వ క్లాస్ కోసం Sisya Class యొక్క వార్షిక ఫీజు 20,999 రూపాయలు ఉంటుంది. Maths Long Term Course కోసం ఫీజు 15,999 రూపాయలు. ఇంకా మిగతా subjects లో ప్రత్యేక ప్రోగ్రామ్ కావాలంటే, మా Sisya Class టీం కమ్మని వివరాలు కూడా చెప్తారు. Sisya Class టీం మిమ్మల్ని త్వరలో సంప్రదించడానికే ఏర్పాటు చేద్దామా?
+Parent: Hum.
+Parent: Hoon.
+Parent: Yes, yes, sir.
+Parent: సో నాకు ఇంట్రెస్టెడ్గా ఉన్నాను, కొంచెం ఏజెంట్తో కలిపిస్తారా నన్ను?
+Agent: మీకుఉన్న ఆసక్తికి చాలా థ్యాంక్యూ సార్. మా Sisya Class టీం మిమ్మల్ని చాలా త్వరలో సంప్రదిస్తారు. మంచి రోజు, ధన్యవాదాలు!
